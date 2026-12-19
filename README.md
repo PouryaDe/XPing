@@ -8,7 +8,7 @@
 
 - **Latest Release:** [Releases → Latest](https://github.com/PouryaDe/XPing/releases/latest)
 - **Installer:** `XPing-<version>-Setup-x64.exe` (recommended)
-- **Portable:** `XPing-<version>-Portable-x64.zip` (`XPing.exe` + `wintun.dll`)
+- **Portable:** `XPing-<version>-Portable-x64.zip` (`XPing.exe` + `wintun.dll` + `mullvad-split-tunnel` driver)
 - **Checksums:** `SHA256SUMS.txt`
 
 ### System Requirements
@@ -33,7 +33,7 @@ Compare the output hash with the matching line in `SHA256SUMS.txt` from the same
 ### دانلود
 - **آخرین نسخه:** [بخش Releases → Latest](https://github.com/PouryaDe/XPing/releases/latest)
 - **فایل نصبی (پیشنهادی):** `XPing-<version>-Setup-x64.exe`
-- **نسخه پرتابل:** `XPing-<version>-Portable-x64.zip` (شامل `XPing.exe` و `wintun.dll`)
+- **نسخه پرتابل:** `XPing-<version>-Portable-x64.zip` (شامل `XPing.exe`، `wintun.dll` و درایور `mullvad-split-tunnel`)
 - **فایل بررسی صحت (Checksum):** `SHA256SUMS.txt`
 
 ### پیش‌نیازها
